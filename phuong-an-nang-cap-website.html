@@ -966,7 +966,7 @@
       <a href="#doi-tac">03. Đối tác &amp; COD</a>
       <a href="#giao-dien">04. Bản vẽ Giao diện</a>
       <a href="#lua-chon">05. Tùy chọn chốt</a>
-      <a href="#chi-phi">06. Chi phí &amp; Lộ trình</a>
+      <a href="#chi-phi">06. Chi phí duy trì</a>
     </nav>
     <button class="btn-print" type="button" onclick="window.print()">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
@@ -1662,17 +1662,16 @@
   </div>
 </section>
 
-<!-- PHẦN 06: DỰ TOÁN CHI PHÍ & LỘ TRÌNH -->
+<!-- PHẦN 06: DỰ TOÁN CHI PHÍ DUY TRÌ -->
 <section id="chi-phi" class="section section-alt">
   <div class="container">
     <div class="sec-head">
-      <span class="sec-num">Phần 06 · Chi phí &amp; Tiến độ</span>
-      <h2>Dự Toán Chi Phí Duy Trì Hàng Tháng &amp; Lộ Trình Triển Khai</h2>
-      <p>Tách bạch rõ chi phí duy trì hạ tầng định kỳ và lộ trình xây dựng bàn giao hệ thống để phòng khám chủ động ngân sách.</p>
+      <span class="sec-num">Phần 06 · Chi phí vận hành</span>
+      <h2>Dự Toán Chi Phí Duy Trì Hệ Thống Hàng Tháng</h2>
+      <p>So sánh chi phí duy trì các dịch vụ bên thứ 3 hàng tháng giữa phương án truyền thống và phương án đề xuất để phòng khám chủ động ngân sách.</p>
     </div>
 
-    <h3 style="font-size:1.12rem;margin-bottom:12px;">6.1. Bảng dự toán chi phí duy trì vận hành hệ thống hàng tháng (Phía Pet24h)</h3>
-    <div class="data-table-wrap" style="margin-bottom:28px;">
+    <div class="data-table-wrap">
       <table class="data-table">
         <thead>
           <tr>
@@ -1705,47 +1704,6 @@
         </tbody>
       </table>
     </div>
-
-    <h3 style="font-size:1.12rem;margin-bottom:12px;">6.2. Lộ trình xây dựng hệ thống &amp; Khung chi phí triển khai (1 lần)</h3>
-    <div class="data-table-wrap">
-      <table class="data-table">
-        <thead>
-          <tr>
-            <th style="width:18%;">Giai đoạn</th>
-            <th style="width:48%;">Nội dung công việc bàn giao</th>
-            <th style="width:16%;">Thời gian dự kiến</th>
-            <th style="width:18%;">Chi phí triển khai</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Giai đoạn 1</strong><br><span style="font-size:0.78rem;color:var(--muted);">Nền tảng Website &amp; Giỏ hàng</span></td>
-            <td contenteditable="true">Chuyển đổi giao diện Pet24h lên WordPress + WooCommerce; trang Đặt lịch khám trực tuyến; tích hợp Giỏ hàng &amp; Thanh toán VietQR tự động / Ship COD.</td>
-            <td contenteditable="true">Tuần 1 – 2</td>
-            <td contenteditable="true">Theo gói báo giá</td>
-          </tr>
-          <tr>
-            <td><strong>Giai đoạn 2</strong><br><span style="font-size:0.78rem;color:var(--muted);">Module Nhắc hẹn Thú y</span></td>
-            <td contenteditable="true">Xây dựng Bảng điều khiển "Lịch hẹn tuần tới", bộ quy tắc tự tính ngày tái khám/tiêm nhắc/ký sinh trùng từ dữ liệu KiotViet &amp; hàng đợi rải tin qua GoClaw Zalo.</td>
-            <td contenteditable="true">Tuần 2 – 3</td>
-            <td contenteditable="true">Đã gồm trong gói</td>
-          </tr>
-          <tr>
-            <td><strong>Giai đoạn 3</strong><br><span style="font-size:0.78rem;color:var(--muted);">Module Đối tác &amp; Đối soát</span></td>
-            <td contenteditable="true">Tự động tách đơn bắn vào Nhóm Zalo từng Đối tác; trang Magic Link xác nhận &amp; nhập mã vận đơn bưu cục; tự chốt đơn sau 7 ngày &amp; Sổ bù trừ công nợ định kỳ.</td>
-            <td contenteditable="true">Tuần 3 – 4</td>
-            <td contenteditable="true">Đã gồm trong gói</td>
-          </tr>
-          <tr class="total-row">
-            <td>TỔNG CỘNG</td>
-            <td contenteditable="true">Trọn gói thiết kế, lập trình, cài đặt máy chủ GoClaw &amp; hướng dẫn nhân sự vận hành</td>
-            <td contenteditable="true">3 – 4 tuần</td>
-            <td contenteditable="true">[Điền tổng báo giá]</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="editable-hint">💡 Mẹo dành cho người lập đề xuất: Bạn có thể nhấp chuột trực tiếp vào các ô ở bảng 6.2 để gõ số tiền báo giá / thời gian cụ thể trước khi bấm nút <strong>"In / Lưu PDF"</strong> ở góc trên cùng (dòng nhắc này sẽ tự ẩn đi khi xuất PDF).</p>
   </div>
 </section>
 
