@@ -961,11 +961,11 @@
       </span>
     </a>
     <nav class="topnav" aria-label="Mục lục đề xuất">
-      <a href="#tong-quan">01. Kiến trúc</a>
+      <a href="#tong-quan">01. Cách hoạt động</a>
       <a href="#nhac-hen">02. Nhắc hẹn</a>
       <a href="#doi-tac">03. Đối tác &amp; COD</a>
-      <a href="#giao-dien">04. Bản vẽ Giao diện</a>
-      <a href="#lua-chon">05. Tùy chọn chốt</a>
+      <a href="#giao-dien">04. Giao diện mẫu</a>
+      <a href="#lua-chon">05. Mục cần chốt</a>
       <a href="#chi-phi">06. Chi phí duy trì</a>
     </nav>
     <button class="btn-print" type="button" onclick="window.print()">
@@ -977,35 +977,35 @@
 
 <section class="hero">
   <div class="container">
-    <div class="hero-meta">Hồ sơ đề xuất giải pháp · Bệnh viện thú y Pet24h Thạch Thất</div>
-    <h1>Phương Án Nâng Cấp Website <span>Chăm Sóc Nhắc Hẹn &amp; Liên Kết Đối Tác</span></h1>
+    <div class="hero-meta">Đề xuất nâng cấp Website · Bệnh viện thú y Pet24h Thạch Thất</div>
+    <h1>Nâng Cấp Website <span>Nhắc Lịch Hẹn Tự Động &amp; Bán Hàng Cùng Đối Tác</span></h1>
     <p class="hero-desc">
-      Lộ trình nâng cấp từ Landing Page giới thiệu lên hệ thống <strong>Website WordPress quản trị tập trung</strong>, kết hợp cổng điều phối <strong>Zalo Cá nhân &amp; Nhóm Zalo tự động (GoClaw)</strong> giúp phòng khám giữ chân khách cũ đúng chu kỳ điều trị và mở rộng bán lẻ cùng đối tác mà không phát sinh chi phí thuê bao Zalo OA hàng tháng.
+      Nâng cấp từ trang giới thiệu hiện tại lên <strong>Website bán hàng &amp; quản lý tập trung</strong>, tự động nhắn tin qua <strong>Zalo Cá nhân &amp; Nhóm Zalo</strong>. Giúp phòng khám giữ chân khách cũ đúng lịch hẹn và bán thêm sản phẩm đối tác mà <strong>không tốn phí Zalo doanh nghiệp hàng tháng</strong>.
     </p>
     <div class="kpi-strip">
       <div class="kpi-card">
         <strong>0đ phí tin nhắn</strong>
-        <span>Tự động gửi nhắc lịch từ Zalo Cá nhân &amp; bắn đơn vào Nhóm Zalo đối tác, không mất phí duy trì Zalo OA / ZNS hay phí API AI.</span>
+        <span>Tự động nhắn nhắc lịch qua Zalo Cá nhân và báo đơn vào Nhóm Zalo đối tác, không mất phí theo từng tin.</span>
       </div>
       <div class="kpi-card">
-        <strong>Quản trị tại 1 nơi</strong>
-        <span>Gom lịch hẹn từ KiotViet, khách đặt trên Web và công nợ đối tác về chung trang quản trị WordPress trực quan.</span>
+        <strong>Quản lý tại 1 nơi</strong>
+        <span>Gom lịch hẹn từ KiotViet, khách đặt trên Web và sổ tiền đối tác về chung một màn hình dễ xem.</span>
       </div>
       <div class="kpi-card">
-        <strong>Đối soát 1 lần / kỳ</strong>
-        <span>Đối tác tự gửi bưu cục (GHTK, GHN, Viettel Post); hệ thống tự động cấn trừ đơn chuyển khoản VietQR &amp; đơn COD.</span>
+        <strong>Chốt tiền 1 lần / kỳ</strong>
+        <span>Đối tác tự gửi bưu cục (GHTK, GHN, Viettel Post). Hệ thống tự cấn trừ tiền chuyển khoản và tiền thu hộ COD.</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PHẦN 01: KIẾN TRÚC TỔNG THỂ -->
+<!-- PHẦN 01: CÁCH HOẠT ĐỘNG TỔNG THỂ -->
 <section id="tong-quan" class="section">
   <div class="container">
     <div class="sec-head">
-      <span class="sec-num">Phần 01 · Định hướng cốt lõi</span>
-      <h2>Mô Hình Vận Hành Trung Tâm Trên WordPress &amp; GoClaw Zalo</h2>
-      <p>Toàn bộ dữ liệu nghiệp vụ được gom về Website WordPress làm trung tâm duy nhất; GoClaw chạy ngầm trên cùng máy chủ làm nhiệm vụ gửi thông báo Zalo tự động 24/7.</p>
+      <span class="sec-num">Phần 01 · Tổng quan cách hoạt động</span>
+      <h2>Mọi Thông Tin Gom Về Website — Tự Động Báo Qua Zalo</h2>
+      <p>Website là nơi lưu trữ và tính toán toàn bộ lịch hẹn, đơn hàng. Bộ kết nối Zalo chạy ngầm tự động gửi thông báo đúng lúc đến khách hàng và đối tác.</p>
     </div>
 
     <div class="arch-box">
@@ -1013,23 +1013,23 @@
         <div class="arch-col">
           <div class="arch-node">
             <h4>1. Hóa đơn KiotViet tại quầy</h4>
-            <p>Đồng bộ SĐT khách, mũi tiêm, thuốc ký sinh trùng &amp; ghi chú hẹn tái khám của bác sĩ.</p>
+            <p>Lấy SĐT khách, mũi tiêm, thuốc ký sinh trùng và ghi chú hẹn tái khám của bác sĩ.</p>
           </div>
           <div class="arch-node">
             <h4>2. Khách đặt trên Website</h4>
-            <p>Khách đặt lịch khám trực tuyến hoặc đặt mua sản phẩm thú cưng (VietQR / Ship COD).</p>
+            <p>Khách đặt lịch khám hoặc mua thức ăn, phụ kiện (chuyển khoản QR hoặc nhận hàng trả tiền).</p>
           </div>
         </div>
 
         <div class="arch-arrow" aria-hidden="true">➔</div>
 
         <div class="arch-node center">
-          <h4>TRUNG TÂM QUẢN TRỊ WEBSITE (WORDPRESS)</h4>
+          <h4>TRANG QUẢN LÝ WEBSITE PET24H</h4>
           <p style="margin-top:6px;">
-            • Tự động tính ngày hẹn kế tiếp (21 ngày, 30 ngày, 90 ngày, 1 năm...)<br>
-            • Thống kê nhanh: <strong>"Tuần tới có bao nhiêu khách hẹn"</strong><br>
-            • Tự động gạch nợ thanh toán chuyển khoản VietQR sau 3 giây<br>
-            • Tách đơn theo Nhà cung ứng &amp; tự tính sổ bù trừ công nợ định kỳ
+            • Tự tính ngày hẹn kế tiếp (21 ngày, 30 ngày, 90 ngày, 1 năm...)<br>
+            • Báo ngay: <strong>"Tuần tới có bao nhiêu khách hẹn"</strong><br>
+            • Tự xác nhận thanh toán chuyển khoản QR sau 3 giây<br>
+            • Tự chia đơn cho từng đối tác &amp; tính sẵn bảng cấn trừ tiền cuối kỳ
           </p>
         </div>
 
@@ -1037,12 +1037,12 @@
 
         <div class="arch-col">
           <div class="arch-node zalo-node">
-            <h4>GoClaw → Zalo Cá nhân Khách</h4>
-            <p>Rải tin nhắn nhắc lịch tái khám/tiêm phòng tự nhiên mỗi sáng; báo mã vận đơn khi hàng gửi đi.</p>
+            <h4>Nhắn Zalo Cá nhân cho Khách</h4>
+            <p>Tự động nhắc lịch tái khám, tiêm phòng mỗi sáng và báo mã vận đơn khi hàng gửi đi.</p>
           </div>
           <div class="arch-node zalo-node">
-            <h4>GoClaw → Nhóm Zalo Đối tác</h4>
-            <p>Bắn chi tiết đơn hàng + Link xác nhận 1 chạm ngay khi có khách đặt mua sản phẩm liên kết.</p>
+            <h4>Báo vào Nhóm Zalo Đối tác</h4>
+            <p>Gửi ngay chi tiết đơn hàng kèm link xác nhận nhanh khi có khách đặt mua sản phẩm.</p>
           </div>
         </div>
       </div>
@@ -1055,36 +1055,36 @@
   <div class="container">
     <div class="sec-head">
       <span class="sec-num">Phần 02 · Tính năng 1</span>
-      <h2>Hệ Thống Đồng Bộ Dữ Liệu &amp; Nhắc Lịch Hẹn Thú Y</h2>
-      <p>Giải quyết bài toán theo dõi sát lịch tái khám, liệu trình tiêm phòng vắc-xin và chu kỳ uống thuốc nội/ngoại ký sinh trùng mà không bắt lễ tân phải nhập liệu thủ công nhiều nơi.</p>
+      <h2>Tự Động Lên Lịch &amp; Nhắc Hẹn Thú Y Qua Zalo</h2>
+      <p>Theo dõi sát lịch tái khám, tiêm phòng và tẩy ký sinh trùng cho từng bé mà lễ tân không phải ghi chép thủ công nhiều nơi.</p>
     </div>
 
     <div class="steps-grid">
       <div class="step-card">
         <div class="step-badge">1</div>
-        <h3>Tự sinh lịch từ KiotViet</h3>
-        <p>Cài sẵn quy tắc theo mã hàng KiotViet: tiêm mũi nhắc (+21 ngày / +1 năm), NexGard (+30 ngày), Bravecto (+90 ngày) hoặc đọc ghi chú nhanh <code>#tk 5n</code> trên hóa đơn cho ca tái khám.</p>
+        <h3>Tự tạo lịch từ KiotViet</h3>
+        <p>Cài sẵn chu kỳ theo từng dịch vụ/thuốc: tiêm nhắc (+21 ngày / +1 năm), NexGard (+30 ngày), Bravecto (+90 ngày) hoặc đọc ghi chú ngắn <code>#tk 5n</code> trên hóa đơn tái khám.</p>
       </div>
       <div class="step-card">
         <div class="step-badge">2</div>
-        <h3>Biết ngay lượng khách tuần tới</h3>
-        <p>Bảng điều khiển trên Website lọc rõ 7 ngày tới có bao nhiêu ca theo từng nhóm dịch vụ. Khi khách quay lại khám trên KiotViet, lịch hẹn tự động chuyển sang <em>Hoàn thành</em>.</p>
+        <h3>Xem nhanh lượng khách tuần tới</h3>
+        <p>Bảng thống kê báo rõ 7 ngày tới có bao nhiêu khách ở từng nhóm dịch vụ. Khi khách đã đến khám lại trên KiotViet, hệ thống tự gạch bỏ để không nhắc thừa.</p>
       </div>
       <div class="step-card">
         <div class="step-badge">3</div>
-        <h3>Rải tin Zalo cá nhân an toàn</h3>
-        <p>Trước ngày hẹn 1–2 ngày, GoClaw tự lấy nick Zalo CSKH nhắn nhắc lịch cho từng khách (cách quãng 4–8 phút/tin, tự đảo câu chào thân thiện, không cần dùng API AI tốn phí).</p>
+        <h3>Nhắn Zalo cá nhân an toàn</h3>
+        <p>Trước hẹn 1–2 ngày, hệ thống tự lấy nick Zalo CSKH nhắn nhắc lịch từng người (gửi cách nhau 4–8 phút và tự thay đổi câu chào cho tự nhiên).</p>
       </div>
       <div class="step-card">
         <div class="step-badge">4</div>
-        <h3>Lễ tân tiếp nhận phản hồi</h3>
-        <p>Khi khách nhắn lại đổi giờ hoặc hỏi tư vấn thêm, tin nhắn hiển thị trực tiếp trên App Zalo Điện thoại &amp; phần mềm Zalo PC của lễ tân để trò chuyện như bình thường.</p>
+        <h3>Lễ tân trả lời như bình thường</h3>
+        <p>Khi khách nhắn lại đổi giờ hoặc hỏi thêm, tin nhắn hiện ngay trên Zalo điện thoại và máy tính tại quầy để lễ tân chăm sóc trực tiếp.</p>
       </div>
     </div>
 
     <div class="notice">
-      <strong>Quy tắc vận hành giữ an toàn tuyệt đối cho tài khoản Zalo phòng khám:</strong>
-      <p>Hệ thống GoClaw đóng vai trò như 1 phiên Zalo Web chạy ngầm trên máy chủ. Nhân viên tại quầy sử dụng bình thường trên <strong>App Zalo Điện thoại</strong> và <strong>phần mềm Zalo PC cài trên máy tính</strong> (không đăng nhập đè trên trình duyệt <code>chat.zalo.me</code> để tránh làm gián đoạn phiên gửi tin tự động).</p>
+      <strong>Lưu ý nhỏ để tài khoản Zalo luôn ổn định:</strong>
+      <p>Hệ thống tự động đang đăng nhập trên bản Zalo trình duyệt Web. Nhân viên phòng khám chỉ cần dùng Zalo trên <strong>điện thoại</strong> và <strong>ứng dụng Zalo cài trên máy tính</strong> như bình thường (không mở thêm trang web <code>chat.zalo.me</code> để tránh làm ngắt kết nối).</p>
     </div>
   </div>
 </section>
@@ -1094,36 +1094,36 @@
   <div class="container">
     <div class="sec-head">
       <span class="sec-num">Phần 03 · Tính năng 2</span>
-      <h2>Liên Kết Sản Phẩm Đối Tác &amp; Quy Trình Đối Soát Khi Gửi Bưu Cục</h2>
-      <p>Thiết kế chuyên biệt cho mô hình <strong>Đối tác tự đóng gói và tự tay gửi qua bưu cục (GHTK / GHN / Viettel Post)</strong> — tối giản thao tác xác nhận đơn và tự động hóa sổ công nợ 2 chiều.</p>
+      <h2>Bán Hàng Liên Kết Đối Tác &amp; Chốt Tiền Gọn Nhẹ</h2>
+      <p>Phù hợp khi <strong>Đối tác tự đóng gói và gửi hàng qua bưu cục (GHTK, GHN, Viettel Post)</strong> — thao tác gọn nhẹ và tự động tính công nợ 2 chiều.</p>
     </div>
 
     <div class="steps-grid">
       <div class="step-card">
         <div class="step-badge">1</div>
         <h3>Khách đặt &amp; Thanh toán</h3>
-        <p>Khách mua hàng trên Web Pet24h: nếu chọn <strong>Chuyển khoản VietQR</strong>, tiền vào thẳng tài khoản Pet24h và đơn tự xác nhận sau 3 giây; hoặc khách chọn <strong>Ship COD</strong> nhận hàng trả tiền.</p>
+        <p>Khách đặt hàng trên Web Pet24h: chọn <strong>Chuyển khoản QR</strong> (tiền về thẳng tài khoản Pet24h, tự xác nhận sau 3 giây) hoặc <strong>Ship COD</strong> (trả tiền khi nhận).</p>
       </div>
       <div class="step-card">
         <div class="step-badge">2</div>
-        <h3>Bắn đơn vào Nhóm Zalo</h3>
-        <p>GoClaw tự tách món hàng theo từng nhà cung cấp và bắn ngay vào <strong>Nhóm Zalo riêng của Đối tác</strong> kèm chỉ thị in đậm: <em>Ghi Thu hộ COD = 0đ</em> (đơn QR) hoặc <em>Thu hộ = Tổng đơn</em> (đơn COD).</p>
+        <h3>Báo đơn vào Nhóm Zalo</h3>
+        <p>Hệ thống tự lọc đúng hàng của đối tác nào gửi vào <strong>Nhóm Zalo riêng của đối tác đó</strong>, ghi rõ: <em>Thu hộ COD = 0đ</em> (đơn đã chuyển khoản) hoặc <em>Thu hộ = Tổng đơn</em>.</p>
       </div>
       <div class="step-card">
         <div class="step-badge">3</div>
-        <h3>Gửi bưu cục &amp; Nhập mã vận đơn</h3>
-        <p>Đối tác bấm vào <strong>Magic Link</strong> (không cần tài khoản/mật khẩu) để xác nhận còn hàng → Mang gửi bưu cục → Nhập Mã vận đơn vào link → GoClaw tự nhắn mã vận đơn cho khách.</p>
+        <h3>Gửi bưu cục &amp; Điền mã đơn</h3>
+        <p>Đối tác bấm vào <strong>link xác nhận nhanh</strong> (không cần đăng nhập mật khẩu) để báo còn hàng → Gửi bưu cục → Nhập mã vận đơn → Hệ thống tự báo Zalo cho khách.</p>
       </div>
       <div class="step-card">
         <div class="step-badge">4</div>
-        <h3>Tự chốt sau 7 ngày &amp; Bù trừ</h3>
-        <p>Sau 7 ngày gửi bưu cục nếu Đối tác không bấm <em>Báo hoàn hàng</em>, đơn tự chốt thành công. Cuối kỳ hệ thống tự cấn trừ tiền hàng đơn QR và hoa hồng đơn COD thành <strong>1 lần chuyển khoản duy nhất</strong>.</p>
+        <h3>Tự chốt sau 7 ngày &amp; Cấn trừ</h3>
+        <p>Sau 7 ngày gửi hàng nếu không có báo hoàn, đơn tự chốt thành công. Cuối kỳ hệ thống tự cấn trừ tiền hàng đơn QR và hoa hồng đơn COD thành <strong>1 lần chuyển khoản duy nhất</strong>.</p>
       </div>
     </div>
 
     <div class="notice safe">
-      <strong>Mẹo bảo vệ thương hiệu khi Đối tác tự gửi bưu cục:</strong>
-      <p>Thống nhất với Đối tác khi tạo phiếu gửi tại GHTK / GHN / Viettel Post ghi mục Tên người gửi trên vỏ hộp là <strong>"Kho đối tác Pet24h Thạch Thất"</strong> — giúp khách nhận diện đúng đơn hàng đã đặt trên Website, hạn chế tối đa tình trạng khách từ chối nhận vì thấy tên shop lạ.</p>
+      <strong>Mẹo giữ uy tín thương hiệu khi Đối tác gửi hàng:</strong>
+      <p>Dặn đối tác khi tạo phiếu ở bưu cục ghi Tên người gửi là <strong>"Kho đối tác Pet24h Thạch Thất"</strong>. Khách nhìn vỏ hộp nhận ra ngay đơn mình đã đặt, tránh từ chối nhận vì tưởng shop lạ.</p>
     </div>
   </div>
 </section>
@@ -1132,21 +1132,21 @@
 <section id="giao-dien" class="section section-alt page-break-before">
   <div class="container">
     <div class="sec-head">
-      <span class="sec-num">Phần 04 · Phương án giao diện (Wireframe nháp)</span>
-      <h2>Bản Vẽ Nháp Các Trang &amp; Giao Diện Của 2 Tính Năng Mới</h2>
-      <p>Dưới đây là bản phác thảo bố cục 6 màn hình chức năng liên quan trực tiếp đến luồng <strong>Nhắc hẹn thú y</strong> và <strong>Đơn hàng đối tác cung ứng</strong> (gồm cả phía Khách hàng, Quản trị Pet24h và Đối tác).</p>
+      <span class="sec-num">Phần 04 · Bản vẽ nháp giao diện</span>
+      <h2>Mô Phỏng 6 Màn Hình Chính Của 2 Tính Năng Mới</h2>
+      <p>Hình phác thảo giao diện thực tế để phòng khám dễ hình dung thao tác của Khách hàng, Lễ tân và Đối tác khi đưa vào sử dụng.</p>
     </div>
 
     <!-- NHÓM GIAO DIỆN TÍNH NĂNG 1 -->
     <div class="wireframe-group-title">
       <span>Tính năng 1</span>
-      <h3>Nhóm Giao Diện Đặt Lịch &amp; Nhắc Hẹn Thú Y (3 Màn hình)</h3>
+      <h3>Giao Diện Đặt Lịch &amp; Nhắc Hẹn Thú Y (3 Màn hình)</h3>
     </div>
 
     <!-- Giao diện 1.1 -->
     <div class="wf-card">
       <div class="wf-caption">
-        <strong>Giao diện 1.1 — Trang Đặt Lịch Khám Trên Website &amp; Bảng QR Kết Nối Zalo Tại Quầy</strong>
+        <strong>Giao diện 1.1 — Trang Đặt Lịch Trên Website &amp; Bảng QR Kết Nối Zalo Tại Quầy</strong>
         <span class="wf-role">Dành cho: Khách hàng</span>
       </div>
       <div class="wf-body">
@@ -1158,7 +1158,7 @@
             </div>
             <div style="padding:16px;">
               <h4 style="font-size:0.95rem;color:var(--brand);margin-bottom:4px;">Đặt Lịch Khám / Tiêm Phòng Cho Bé</h4>
-              <p style="font-size:0.75rem;color:#64748b;margin-bottom:12px;">Thông tin tự động lưu vào lịch hẹn phòng khám và nhắc lịch qua Zalo.</p>
+              <p style="font-size:0.75rem;color:#64748b;margin-bottom:12px;">Thông tin tự lưu vào lịch phòng khám và nhắc lịch qua Zalo.</p>
               <div class="form-grid">
                 <div class="wf-field"><label>Họ tên chủ nuôi *</label><span>Chị Minh Anh</span></div>
                 <div class="wf-field"><label>Số điện thoại Zalo *</label><span>0984 312 210</span></div>
@@ -1168,14 +1168,14 @@
                 <div class="wf-field"><label>Khung giờ ưu tiên</label><span>Buổi chiều (14:00 – 17:30) ▾</span></div>
               </div>
               <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
-                <span style="font-size:0.72rem;color:#64748b;">✓ Tự động báo lễ tân ngay qua Zalo</span>
+                <span style="font-size:0.72rem;color:#64748b;">✓ Tự động báo lễ tân qua Zalo</span>
                 <span class="mock-btn primary">Xác nhận Đặt lịch khám</span>
               </div>
             </div>
           </div>
 
           <div class="qr-standee">
-            <span class="pill orange">Standee nhỏ đặt quầy thu ngân</span>
+            <span class="pill orange">Bảng QR nhỏ đặt quầy thu ngân</span>
             <strong style="font-size:0.9rem;color:var(--ink);">Quét Zalo Nhận Sổ Nhắc Tiêm &amp; Tái Khám Tự Động</strong>
             <div class="qr-box" aria-hidden="true">
               <svg width="84" height="84" viewBox="0 0 84 84" fill="none">
@@ -1189,7 +1189,7 @@
                 <path d="M38 8h8v18h-8zM54 38h12v8H54zM70 46h10v14H70zM38 56h12v10H38zM54 66h22v12H54z" fill="#2f1a12"/>
               </svg>
             </div>
-            <p style="font-size:0.74rem;color:var(--muted);">Khách quét gửi 1 tin nhắn kèm SĐT lúc thanh toán giúp hệ thống lưu ID Zalo chính xác 100%, không lo bị chặn tin người lạ.</p>
+            <p style="font-size:0.74rem;color:var(--muted);">Khách quét gửi 1 tin nhắn lúc thanh toán giúp hệ thống lưu đúng Zalo của khách, không lo bị chặn tin người lạ.</p>
           </div>
         </div>
       </div>
@@ -1198,29 +1198,29 @@
     <!-- Giao diện 1.2 -->
     <div class="wf-card">
       <div class="wf-caption">
-        <strong>Giao diện 1.2 — Màn Hình Quản Trị: Thống Kê "Tuần Tới Có Bao Nhiêu Người" &amp; Hàng Đợi Nhắc Hẹn</strong>
-        <span class="wf-role">Dành cho: Chủ phòng khám &amp; Lễ tân (WP-Admin)</span>
+        <strong>Giao diện 1.2 — Bảng Quản Lý: Thống Kê "Tuần Tới Có Bao Nhiêu Khách" &amp; Lịch Gửi Zalo</strong>
+        <span class="wf-role">Dành cho: Chủ phòng khám &amp; Lễ tân</span>
       </div>
       <div class="wf-body">
         <div class="browser-mock">
           <div class="browser-bar">
             <div class="dots"><i></i><i></i><i></i></div>
-            <div class="url-pill">pet24hthachthat.vn/wp-admin/admin.php?page=pet24h-lich-hen</div>
+            <div class="url-pill">pet24hthachthat.vn/quan-ly/lich-hen-tuan-toi</div>
           </div>
           <div class="wp-layout">
             <div class="wp-sidebar">
-              <div>Bảng tin WordPress</div>
+              <div>Tổng quan Web</div>
               <div class="active">Lịch hẹn &amp; Nhắc Zalo</div>
-              <div>Sản phẩm (Woo)</div>
+              <div>Cửa hàng sản phẩm</div>
               <div>Đơn hàng &amp; Đối tác</div>
-              <div>Đối soát công nợ</div>
-              <div>Quy tắc chu kỳ SKU</div>
+              <div>Sổ đối soát tiền</div>
+              <div>Cài đặt lịch nhắc</div>
             </div>
             <div class="wp-main">
               <div class="wp-topbar">
                 <h4>Lịch Hẹn Chăm Sóc · Tuần tới (03/12 – 09/12/2026)</h4>
                 <div class="wp-btns">
-                  <span class="mock-btn">↑ Nhập Excel KiotViet cuối ca</span>
+                  <span class="mock-btn">↑ Tải file Excel KiotViet</span>
                   <span class="mock-btn primary">+ Thêm lịch hẹn nhanh</span>
                 </div>
               </div>
@@ -1250,7 +1250,7 @@
                       <th>Thú cưng / Hạng mục</th>
                       <th>Ngày đến hạn</th>
                       <th>Nguồn lịch</th>
-                      <th>Trạng thái nhắc Zalo (GoClaw)</th>
+                      <th>Trạng thái nhắc Zalo</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -1273,14 +1273,14 @@
                       <td>Bé Bông · Nhắc viên NexGard</td>
                       <td><strong>06/12/2026</strong></td>
                       <td>KiotViet (+30 ngày)</td>
-                      <td><span class="pill amber">Chờ rải tin sáng 04/12 (09:10)</span></td>
+                      <td><span class="pill amber">Chờ tự gửi sáng 04/12 (09:10)</span></td>
                     </tr>
                     <tr>
                       <td><strong>Cô Lan</strong><br><span style="color:#64748b;">0389.112.xxx</span></td>
                       <td>Bé Vàng · Cắt chỉ hậu phẫu</td>
                       <td><strong>05/12/2026</strong></td>
                       <td>Lễ tân tạo nhanh</td>
-                      <td><span class="mock-btn zalo" style="padding:3px 8px;font-size:0.68rem;">Chưa nối UID · Mở Zalo tay</span></td>
+                      <td><span class="mock-btn zalo" style="padding:3px 8px;font-size:0.68rem;">Chưa nối Zalo · Mở nhắn tay</span></td>
                     </tr>
                   </tbody>
                 </table>
@@ -1312,19 +1312,19 @@
                 Dạ Pet24h Thạch Thất chào chị Minh Anh ạ! 🐾<br>
                 Phòng khám xin phép nhắc lịch cho <strong>bé Miu</strong>: Thứ Sáu ngày <strong>05/12</strong> này bé đến lịch <strong>tiêm nhắc mũi 2 vắc-xin 4 bệnh</strong> (cách mũi đầu 21 ngày).<br>
                 Chị dự kiến đưa bé qua buổi sáng hay chiều để lễ tân giữ lịch trước giúp mình nhé ạ!
-                <span class="chat-time">08:52 · Gửi tự động từ hàng đợi Website</span>
+                <span class="chat-time">08:52 · Hệ thống tự gửi</span>
               </div>
               <div class="chat-bubble">
                 Chiều thứ 6 tầm 4h30 chị đi làm về đưa bé qua nhé em ơi.
-                <span class="chat-time">09:04 · Khách nhắn lại (Nổi trên Zalo PC lễ tân)</span>
+                <span class="chat-time">09:04 · Khách nhắn lại (Hiện trên Zalo lễ tân)</span>
               </div>
             </div>
           </div>
           <div style="display:grid;gap:12px;">
             <div class="step-card" style="box-shadow:none;">
-              <h3>Vì sao giao diện Zalo Cá nhân hiệu quả cao?</h3>
-              <p>• Tin nhắn nằm ngay trong luồng trò chuyện cá nhân quen thuộc, tỷ lệ khách đọc đạt trên 95% (không bị trôi vào mục Tin thông báo doanh nghiệp).</p>
-              <p style="margin-top:8px;">• Website tự trộn ngẫu nhiên các mẫu câu chào đầu &amp; lời chúc bằng PHP trước khi chuyển qua GoClaw gửi đi — đảm bảo tự nhiên như nhân viên gõ tay mà <strong>không tốn phí API AI</strong>.</p>
+              <h3>Vì sao nhắc qua Zalo Cá nhân hiệu quả cao?</h3>
+              <p>• Tin nhắn hiện ngay mục trò chuyện thường ngày, tỷ lệ khách đọc trên 95% (không bị trôi vào mục tin quảng cáo).</p>
+              <p style="margin-top:8px;">• Hệ thống tự thay đổi câu chào và lời chúc thân thiện cho từng khách mà <strong>không tốn phí duy trì hàng tháng</strong>.</p>
             </div>
           </div>
         </div>
@@ -1334,13 +1334,13 @@
     <!-- NHÓM GIAO DIỆN TÍNH NĂNG 2 -->
     <div class="wireframe-group-title page-break-before">
       <span>Tính năng 2</span>
-      <h3>Nhóm Giao Diện Đơn Hàng Đối Tác Cung Ứng &amp; Sổ Đối Soát (3 Màn hình)</h3>
+      <h3>Giao Diện Đơn Hàng Đối Tác &amp; Sổ Đối Soát Tiền (3 Màn hình)</h3>
     </div>
 
     <!-- Giao diện 2.1 -->
     <div class="wf-card">
       <div class="wf-caption">
-        <strong>Giao diện 2.1 — Trang Giỏ Hàng &amp; Thanh Toán VietQR Tự Động / Ship COD Trên Website</strong>
+        <strong>Giao diện 2.1 — Trang Thanh Toán Chuyển Khoản VietQR / Ship COD Trên Website</strong>
         <span class="wf-role">Dành cho: Khách mua hàng trên Website</span>
       </div>
       <div class="wf-body">
@@ -1351,19 +1351,19 @@
           </div>
           <div style="padding:16px;" class="dual-grid">
             <div>
-              <h4 style="font-size:0.94rem;margin-bottom:10px;">Thông tin người nhận &amp; Phương thức thanh toán</h4>
+              <h4 style="font-size:0.94rem;margin-bottom:10px;">Thông tin người nhận &amp; Hình thức thanh toán</h4>
               <div class="form-grid" style="margin-bottom:10px;">
                 <div class="wf-field"><label>Người nhận hàng</label><span>Anh Tuấn · 0968 552 xxx</span></div>
                 <div class="wf-field"><label>Địa chỉ giao hàng</label><span>Thôn 3, Thạch Hòa, Thạch Thất, HN</span></div>
               </div>
               <div style="display:grid;gap:8px;">
                 <div class="wf-field" style="border-color:var(--brand);background:#fff7ed;">
-                  <span style="color:var(--brand);">● Chuyển khoản ngân hàng nhanh (Quét mã VietQR)</span>
-                  <label style="margin-top:3px;">Hệ thống tự động xác nhận thanh toán trong 3 giây ngay sau khi chuyển khoản.</label>
+                  <span style="color:var(--brand);">● Chuyển khoản nhanh (Quét mã VietQR)</span>
+                  <label style="margin-top:3px;">Tự động xác nhận đã thanh toán sau 3 giây khi chuyển khoản xong.</label>
                 </div>
                 <div class="wf-field">
-                  <span>○ Thanh toán tiền mặt khi nhận hàng (Ship COD)</span>
-                  <label style="margin-top:3px;">Kiểm tra hàng và thanh toán trực tiếp cho bưu tá giao hàng.</label>
+                  <span>○ Trả tiền mặt khi nhận hàng (Ship COD)</span>
+                  <label style="margin-top:3px;">Kiểm tra hàng và thanh toán trực tiếp cho người giao hàng.</label>
                 </div>
               </div>
             </div>
@@ -1371,7 +1371,7 @@
               <strong style="font-size:0.85rem;display:block;margin-bottom:8px;">Tóm tắt đơn #1048</strong>
               <div style="font-size:0.76rem;color:#334155;display:grid;gap:5px;border-bottom:1px solid #e2e8f0;padding-bottom:8px;margin-bottom:8px;">
                 <div style="display:flex;justify-content:space-between;"><span>1× Hạt Royal Canin Indoor 2kg</span><strong>450.000đ</strong></div>
-                <div style="display:flex;justify-content:space-between;"><span>Phí vận chuyển tiêu chuẩn</span><strong>30.000đ</strong></div>
+                <div style="display:flex;justify-content:space-between;"><span>Phí giao hàng tiêu chuẩn</span><strong>30.000đ</strong></div>
               </div>
               <div style="display:flex;justify-content:space-between;font-size:0.9rem;margin-bottom:10px;">
                 <strong>Tổng thanh toán:</strong>
@@ -1389,8 +1389,8 @@
     <!-- Giao diện 2.2 -->
     <div class="wf-card">
       <div class="wf-caption">
-        <strong>Giao diện 2.2 — Cặp Màn Hình Điện Thoại Của Đối Tác: Tin Báo Nhóm Zalo &amp; Trang Magic Link Bưu Cục</strong>
-        <span class="wf-role">Dành cho: Đối tác cung ứng (Không cần cài App / Không cần mật khẩu)</span>
+        <strong>Giao diện 2.2 — Màn Hình Điện Thoại Đối Tác: Tin Báo Nhóm Zalo &amp; Phiếu Xác Nhận Gửi Bưu Cục</strong>
+        <span class="wf-role">Dành cho: Đối tác (Không cần cài ứng dụng hay nhớ mật khẩu)</span>
       </div>
       <div class="wf-body">
         <div class="dual-phones">
@@ -1400,7 +1400,7 @@
               <div class="zalo-avatar">ĐT</div>
               <div>
                 <strong>Nhóm Đơn Hàng: Kho Thức Ăn A × Pet24h</strong>
-                <small>3 thành viên (Admin Pet24h, Đối tác A, GoClaw)</small>
+                <small>3 thành viên (Pet24h, Đối tác A, Zalo tự động)</small>
               </div>
             </div>
             <div class="zalo-chat-area">
@@ -1409,21 +1409,21 @@
                 <div class="cod-alert">✅ KHÁCH ĐÃ CHUYỂN KHOẢN<br>GỬI BƯU CỤC GHI THU HỘ COD = 0đ</div>
                 • Sản phẩm: <strong>1× Royal Canin Indoor 2kg</strong><br>
                 • Giao tới: Anh Tuấn – Thạch Hòa, Thạch Thất, HN<br>
-                • Lưu ý tên gửi: <em>Kho đối tác Pet24h</em><br><br>
-                👉 <strong>Bấm link xác nhận &amp; nhập mã bưu cục:</strong><br>
-                <span style="color:var(--zalo);text-decoration:underline;">pet24h.vn/doi-tac/don-1048?k=9f3a...</span>
-                <span class="chat-time">14:18 · Tự động bắn ngay khi đơn xác nhận</span>
+                • Tên người gửi: <em>Kho đối tác Pet24h</em><br><br>
+                👉 <strong>Bấm link xác nhận &amp; điền mã bưu cục:</strong><br>
+                <span style="color:var(--zalo);text-decoration:underline;">pet24h.vn/doi-tac/don-1048</span>
+                <span class="chat-time">14:18 · Tự báo ngay khi có đơn</span>
               </div>
               <div class="chat-bubble" style="font-size:0.72rem;background:#f8fafc;color:#475569;">
-                <em>(Ví dụ nếu khách chọn COD, nhãn trên sẽ tự đổi màu vàng: <strong>💵 ĐƠN SHIP COD — GHI THU HỘ BƯU CỤC: 480.000đ</strong>)</em>
+                <em>(Nếu khách chọn trả tiền khi nhận, ô trên tự đổi màu vàng: <strong>💵 ĐƠN SHIP COD — GHI THU HỘ BƯU CỤC: 480.000đ</strong>)</em>
               </div>
             </div>
           </div>
 
-          <!-- Phone B: Magic Link -->
+          <!-- Phone B: Phiếu xử lý nhanh -->
           <div class="phone-mock">
             <div style="background:var(--brand);color:#fff;padding:11px 15px;">
-              <strong style="display:block;font-size:0.86rem;">Phiếu Xử Lý Đơn Đối Tác #1048</strong>
+              <strong style="display:block;font-size:0.86rem;">Phiếu Xử Lý Đơn #1048</strong>
               <small style="font-size:0.7rem;opacity:0.9;">Kho Thức Ăn A · Thao tác 2 chạm trên điện thoại</small>
             </div>
             <div style="padding:14px;display:grid;gap:10px;font-size:0.78rem;">
@@ -1433,7 +1433,7 @@
               </div>
 
               <div style="border:1px solid #e2e8f0;border-radius:8px;padding:10px;">
-                <strong style="display:block;margin-bottom:6px;">Bước 1: Xác nhận tồn kho</strong>
+                <strong style="display:block;margin-bottom:6px;">Bước 1: Báo còn hàng</strong>
                 <div style="display:flex;gap:8px;">
                   <span class="mock-btn primary" style="flex:1;text-align:center;">✓ Đã nhận &amp; Còn hàng</span>
                   <span class="mock-btn" style="color:#b91c1c;">Báo hết hàng</span>
@@ -1441,14 +1441,14 @@
               </div>
 
               <div style="border:1px solid #e2e8f0;border-radius:8px;padding:10px;display:grid;gap:8px;">
-                <strong>Bước 2: Điền mã phiếu sau khi gửi bưu cục</strong>
-                <div class="wf-field"><label>Đơn vị bưu cục đã gửi</label><span>Viettel Post (hoặc GHTK / GHN) ▾</span></div>
+                <strong>Bước 2: Nhập mã sau khi gửi bưu cục</strong>
+                <div class="wf-field"><label>Hãng bưu cục đã gửi</label><span>Viettel Post (hoặc GHTK / GHN) ▾</span></div>
                 <div class="wf-field"><label>Mã vận đơn trên biên lai *</label><span>VTP892341102</span></div>
                 <span class="mock-btn primary" style="text-align:center;padding:8px;">Xác nhận Đã gửi hàng (Tự báo Zalo khách)</span>
               </div>
 
               <div style="text-align:center;padding-top:2px;">
-                <span style="font-size:0.71rem;color:#b45309;text-decoration:underline;">Khách từ chối nhận? Bấm Báo hoàn hàng (trong 7 ngày)</span>
+                <span style="font-size:0.71rem;color:#b45309;text-decoration:underline;">Khách không nhận hàng? Bấm Báo hoàn đơn (trong 7 ngày)</span>
               </div>
             </div>
           </div>
@@ -1459,39 +1459,39 @@
     <!-- Giao diện 2.3 -->
     <div class="wf-card">
       <div class="wf-caption">
-        <strong>Giao diện 2.3 — Màn Hình Quản Trị: Sổ Đối Soát &amp; Bù Trừ Công Nợ Định Kỳ Với Đối Tác</strong>
-        <span class="wf-role">Dành cho: Chủ phòng khám / Kế toán (WP-Admin)</span>
+        <strong>Giao diện 2.3 — Bảng Quản Lý: Sổ Đối Soát &amp; Cấn Trừ Tiền Định Kỳ Với Đối Tác</strong>
+        <span class="wf-role">Dành cho: Chủ phòng khám / Kế toán</span>
       </div>
       <div class="wf-body">
         <div class="browser-mock">
           <div class="browser-bar">
             <div class="dots"><i></i><i></i><i></i></div>
-            <div class="url-pill">pet24hthachthat.vn/wp-admin/admin.php?page=pet24h-doi-soat-doi-tac</div>
+            <div class="url-pill">pet24hthachthat.vn/quan-ly/doi-soat-doi-tac</div>
           </div>
           <div style="padding:18px;background:#f8fafc;">
             <div class="wp-topbar">
-              <h4>Đối Soát Công Nợ: Kho Thức Ăn A · Kỳ 01/12 – 07/12/2026</h4>
+              <h4>Bảng Chốt Tiền: Kho Thức Ăn A · Kỳ 01/12 – 07/12/2026</h4>
               <div class="wp-btns">
                 <span class="mock-btn">↓ Xuất bảng kê Excel / PDF</span>
-                <span class="mock-btn primary">✓ Đánh dấu Đã tất toán kỳ này</span>
+                <span class="mock-btn primary">✓ Đã thanh toán xong kỳ này</span>
               </div>
             </div>
 
             <div class="netting-grid">
               <div class="net-card">
-                <small>1. Đơn khách quét VietQR (Pet24h giữ tiền)</small>
+                <small>1. Đơn khách chuyển khoản (Pet24h cầm tiền)</small>
                 <strong>+ 1.250.000đ</strong>
-                <span style="display:block;font-size:0.7rem;color:#64748b;margin-top:2px;">5 đơn · Cộng Giá sỉ + Phí ship khoán trả Đối tác</span>
+                <span style="display:block;font-size:0.7rem;color:#64748b;margin-top:2px;">5 đơn · Cộng Giá sỉ + Ship cố định trả Đối tác</span>
               </div>
               <div class="net-op">−</div>
               <div class="net-card">
-                <small>2. Đơn Ship COD (Đối tác nhận tiền từ bưu cục)</small>
+                <small>2. Đơn Ship COD (Đối tác nhận tiền bưu cục)</small>
                 <strong>960.000đ</strong>
-                <span style="display:block;font-size:0.7rem;color:#64748b;margin-top:2px;">12 đơn · Trừ phần Hoa hồng Đối tác trả Pet24h</span>
+                <span style="display:block;font-size:0.7rem;color:#64748b;margin-top:2px;">12 đơn · Trừ tiền Hoa hồng Đối tác trả Pet24h</span>
               </div>
               <div class="net-op">=</div>
               <div class="net-card final">
-                <small>CHỐT BÙ TRỪ CUỐI KỲ (1 LỆNH DUY NHẤT)</small>
+                <small>CHỐT CẤN TRỪ CUỐI KỲ (1 LỆNH DUY NHẤT)</small>
                 <strong>Pet24h chuyển trả: 290.000đ</strong>
                 <span style="display:block;font-size:0.7rem;color:#065f46;margin-top:2px;">(Nếu số âm: Tự tạo mã QR để Đối tác chuyển trả Pet24h)</span>
               </div>
@@ -1502,17 +1502,17 @@
                 <thead>
                   <tr>
                     <th>Mã đơn</th>
-                    <th>Hình thức khách trả</th>
+                    <th>Khách thanh toán</th>
                     <th>Mã bưu cục</th>
                     <th>Giá bán lẻ</th>
                     <th>Giá sỉ Đối tác</th>
-                    <th>Bù trừ vào sổ Đối tác</th>
+                    <th>Tính vào sổ Đối tác</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
                     <td><strong>#1048</strong></td>
-                    <td><span class="pill blue">Đã thu VietQR (Pet24h cầm)</span></td>
+                    <td><span class="pill blue">Chuyển khoản QR (Pet24h cầm)</span></td>
                     <td>VTP892341102</td>
                     <td>450.000đ (+30k ship)</td>
                     <td>350.000đ</td>
@@ -1524,7 +1524,7 @@
                     <td>GHTK9920184</td>
                     <td>320.000đ (+30k ship)</td>
                     <td>240.000đ</td>
-                    <td><strong style="color:#b91c1c;">− 80.000đ</strong> <em>(Khấu trừ lãi về Pet24h)</em></td>
+                    <td><strong style="color:#b91c1c;">− 80.000đ</strong> <em>(Trừ lãi về Pet24h)</em></td>
                   </tr>
                 </tbody>
               </table>
@@ -1540,30 +1540,30 @@
 <section id="lua-chon" class="section page-break-before">
   <div class="container">
     <div class="sec-head">
-      <span class="sec-num">Phần 05 · Bảng chốt phương án vận hành</span>
-      <h2>Các Hạng Mục Tùy Chọn Dành Cho Pet24h Lựa Chọn</h2>
-      <p>Ngoài nền tảng cốt lõi đã thống nhất (WordPress + GoClaw Zalo cá nhân &amp; Nhóm Zalo), Quý khách vui lòng chọn phương án phù hợp nhất ở 5 hạng mục vận hành dưới đây <em>(có thể bấm chọn trực tiếp trên màn hình)</em>:</p>
+      <span class="sec-num">Phần 05 · Các mục cần phòng khám chọn</span>
+      <h2>5 Tùy Chọn Vận Hành Để Pet24h Quyết Định</h2>
+      <p>Quý khách chọn phương án thuận tiện nhất cho phòng khám ở 5 mục dưới đây <em>(có thể bấm chọn trực tiếp trên màn hình)</em>:</p>
     </div>
 
     <!-- Hạng mục 1 -->
     <div class="choice-block" data-group="kiot">
       <div class="choice-head">
-        <h3>1. Phương thức đồng bộ Hóa đơn từ KiotViet về Website</h3>
+        <h3>1. Cách đưa hóa đơn từ KiotViet lên Website</h3>
       </div>
       <div class="choice-options">
         <div class="opt-card selected" onclick="selectOption(this)">
           <div class="opt-top">
             <span class="check-circle"></span>
-            <strong>Phương án 1A: Xuất &amp; Tải file Excel Hóa đơn cuối ca <span class="rec-tag">0đ phát sinh</span></strong>
+            <strong>Cách 1A: Tải file Excel hóa đơn cuối ngày <span class="rec-tag">0đ phát sinh</span></strong>
           </div>
-          <p>Cuối ngày thu ngân xuất file Excel hóa đơn trên KiotViet thả lên Website (mất 30 giây). Tự lọc trùng mã hóa đơn và tự sinh toàn bộ lịch nhắc hẹn. Dùng được trên <strong>mọi gói KiotViet hiện tại</strong> mà không tốn phí nâng gói.</p>
+          <p>Cuối ca thu ngân xuất file Excel trên KiotViet thả lên Web (mất 30 giây). Tự lọc trùng và tự tạo lịch hẹn, dùng được với <strong>mọi gói KiotViet</strong> không cần nâng cấp.</p>
         </div>
         <div class="opt-card" onclick="selectOption(this)">
           <div class="opt-top">
             <span class="check-circle"></span>
-            <strong>Phương án 1B: Tự động kéo qua cổng API KiotViet (30 phút/lần)</strong>
+            <strong>Cách 1B: Kết nối tự động với KiotViet (30 phút/lần)</strong>
           </div>
-          <p>Website tự động kết nối lấy hóa đơn mới không cần thao tác tay. Áp dụng ngay nếu KiotViet của phòng khám đang ở <strong>Gói Cao cấp</strong> (nếu đang dùng gói thấp hơn muốn bật API sẽ chênh phí gói KiotViet ~160k–220k/tháng).</p>
+          <p>Website tự kéo hóa đơn mới không cần thao tác tay. Dùng ngay nếu KiotViet đang ở <strong>Gói Cao cấp</strong> (nếu đang ở gói thấp hơn cần nâng gói thêm ~160k–220k/tháng).</p>
         </div>
       </div>
     </div>
@@ -1571,22 +1571,22 @@
     <!-- Hạng mục 2 -->
     <div class="choice-block" data-group="sim">
       <div class="choice-head">
-        <h3>2. Tài khoản Zalo Cá nhân dùng để tự động nhắn nhắc hẹn</h3>
+        <h3>2. Số Zalo cá nhân dùng để tự động nhắn nhắc hẹn</h3>
       </div>
       <div class="choice-options">
         <div class="opt-card selected" onclick="selectOption(this)">
           <div class="opt-top">
             <span class="check-circle"></span>
-            <strong>Phương án 2A: Dùng 1 SIM phụ riêng làm "Zalo CSKH Pet24h" <span class="rec-tag">Khuyên dùng</span></strong>
+            <strong>Cách 2A: Dùng 1 SIM phụ riêng tên "CSKH Pet24h" <span class="rec-tag">Khuyên dùng</span></strong>
           </div>
-          <p>Tách biệt hoàn toàn với số Hotline cấp cứu <code>0983376911</code> để bảo vệ an toàn tuyệt đối 100% cho đường dây nóng của bệnh viện; đặt tên &amp; ảnh đại diện chuẩn thương hiệu Pet24h.</p>
+          <p>Tách riêng khỏi số Hotline cấp cứu <code>0983376911</code> để bảo vệ an toàn 100% cho số điện thoại chính của bệnh viện.</p>
         </div>
         <div class="opt-card" onclick="selectOption(this)">
           <div class="opt-top">
             <span class="check-circle"></span>
-            <strong>Phương án 2B: Dùng chung số Zalo hiện tại (0983376911)</strong>
+            <strong>Cách 2B: Dùng chung số Zalo hiện tại (0983376911)</strong>
           </div>
-          <p>Giữ nguyên luồng lịch sử chat cũ với khách quen, nhưng bắt buộc giới hạn số lượng tin nhắc mỗi ngày ở ngưỡng thấp và tuyệt đối không đăng nhập đè Zalo Web trên trình duyệt.</p>
+          <p>Giữ nguyên lịch sử trò chuyện cũ với khách quen, nhưng cần giới hạn số tin nhắn tự động mỗi ngày để tránh bị Zalo hạn chế.</p>
         </div>
       </div>
     </div>
@@ -1594,22 +1594,22 @@
     <!-- Hạng mục 3 -->
     <div class="choice-block" data-group="uid">
       <div class="choice-head">
-        <h3>3. Cách kết nối Zalo với khách hàng mới tại phòng khám</h3>
+        <h3>3. Cách kết nối Zalo với khách đến khám lần đầu</h3>
       </div>
       <div class="choice-options">
         <div class="opt-card selected" onclick="selectOption(this)">
           <div class="opt-top">
             <span class="check-circle"></span>
-            <strong>Phương án 3A: Đặt bảng QR Zalo tại quầy thu ngân <span class="rec-tag">Khuyên dùng</span></strong>
+            <strong>Cách 3A: Đặt bảng mã QR Zalo tại quầy thu ngân <span class="rec-tag">Khuyên dùng</span></strong>
           </div>
-          <p>Khách quét mã nhắn 1 tin lúc thanh toán để nhận sổ nhắc lịch điện tử → Hệ thống lưu ID Zalo chính xác 100%, không bị vướng chế độ "Chặn tìm kiếm / Chặn tin nhắn người lạ".</p>
+          <p>Khách quét mã nhắn 1 tin lúc thanh toán để nhận sổ nhắc lịch → Hệ thống lưu chính xác Zalo khách, không lo bị chặn tin người lạ.</p>
         </div>
         <div class="opt-card" onclick="selectOption(this)">
           <div class="opt-top">
             <span class="check-circle"></span>
-            <strong>Phương án 3B: Tự dò tìm theo SĐT + Nút nhắn tay dự phòng</strong>
+            <strong>Cách 3B: Tự tìm Zalo theo SĐT + Nút nhắn tay dự phòng</strong>
           </div>
-          <p>Hệ thống tự dò tìm tài khoản Zalo từ SĐT trên hóa đơn (trong giới hạn an toàn của Zalo); nếu khách khóa tìm kiếm SĐT sẽ hiển thị nút mở chat nhanh trên bảng quản trị cho lễ tân.</p>
+          <p>Hệ thống tự tìm Zalo theo SĐT trên hóa đơn. Nếu khách chặn tìm kiếm SĐT thì hiện nút bấm để lễ tân mở nhắn tay.</p>
         </div>
       </div>
     </div>
@@ -1617,22 +1617,22 @@
     <!-- Hạng mục 4 -->
     <div class="choice-block" data-group="ship">
       <div class="choice-head">
-        <h3>4. Quy ước Phí vận chuyển (Ship) cho đơn hàng của Đối tác cung ứng</h3>
+        <h3>4. Cách tính tiền giao hàng (Ship) cho đơn của Đối tác</h3>
       </div>
       <div class="choice-options">
         <div class="opt-card selected" onclick="selectOption(this)">
           <div class="opt-top">
             <span class="check-circle"></span>
-            <strong>Phương án 4A: Thu phí ship đồng giá trên Website (VD: 30.000đ/đơn) <span class="rec-tag">Khuyên dùng</span></strong>
+            <strong>Cách 4A: Thu phí ship cố định trên Web (VD: 30.000đ/đơn) <span class="rec-tag">Khuyên dùng</span></strong>
           </div>
-          <p>Khách biết tổng tiền minh bạch ngay trên Web. Đơn COD đối tác hưởng khoản ship thu hộ để tự trả bưu cục; đơn VietQR cuối kỳ Pet24h hoàn đúng mức ship khoán cho đối tác (không cần chụp đối chiếu biên lai lẻ).</p>
+          <p>Khách biết tổng tiền ngay khi đặt. Đơn COD đối tác cầm khoản ship này tự trả bưu cục; đơn chuyển khoản cuối kỳ Pet24h trả lại đúng 30.000đ/đơn (không cần đối chiếu biên lai lẻ).</p>
         </div>
         <div class="opt-card" onclick="selectOption(this)">
           <div class="opt-top">
             <span class="check-circle"></span>
-            <strong>Phương án 4B: Web chỉ thu tiền hàng — Khách tự trả cước cho bưu tá</strong>
+            <strong>Cách 4B: Web chỉ thu tiền hàng — Khách tự trả cước bưu tá</strong>
           </div>
-          <p>Trên Website báo giá chưa gồm phí vận chuyển; khi đối tác gửi hàng tại bưu cục sẽ tích chọn mục "Người nhận tự trả cước", tách hoàn toàn tiền ship ra khỏi công nợ hai bên.</p>
+          <p>Giá trên Web chưa gồm phí giao hàng. Khi gửi bưu cục, đối tác tích chọn "Người nhận trả phí" để tách hẳn tiền ship ra khỏi sổ hai bên.</p>
         </div>
       </div>
     </div>
@@ -1640,22 +1640,22 @@
     <!-- Hạng mục 5 -->
     <div class="choice-block" data-group="cycle">
       <div class="choice-head">
-        <h3>5. Chu kỳ chốt sổ đối soát &amp; thanh toán bù trừ với Đối tác</h3>
+        <h3>5. Lịch chốt sổ &amp; chuyển tiền định kỳ với Đối tác</h3>
       </div>
       <div class="choice-options">
         <div class="opt-card selected" onclick="selectOption(this)">
           <div class="opt-top">
             <span class="check-circle"></span>
-            <strong>Phương án 5A: Đối soát 1 tuần / lần (Thứ Sáu hàng tuần)</strong>
+            <strong>Cách 5A: Chốt tiền 1 tuần / lần (Thứ Sáu hàng tuần)</strong>
           </div>
-          <p>Dòng tiền xoay vòng nhanh cho đối tác cung ứng, số lượng đơn mỗi kỳ vừa phải, rất dễ rà soát nhanh trong 2 phút.</p>
+          <p>Xoay vòng vốn nhanh cho đối tác, lượng đơn ít nên kiểm tra lại chỉ mất vài phút.</p>
         </div>
         <div class="opt-card" onclick="selectOption(this)">
           <div class="opt-top">
             <span class="check-circle"></span>
-            <strong>Phương án 5B: Đối soát 2 tuần / lần (Ngày 01 &amp; 15 hàng tháng)</strong>
+            <strong>Cách 5B: Chốt tiền 2 tuần / lần (Ngày 01 &amp; 15 hàng tháng)</strong>
           </div>
-          <p>Tiết kiệm tối đa số lần giao dịch chuyển khoản trong tháng cho bộ phận kế toán của phòng khám.</p>
+          <p>Giảm số lần chuyển khoản trong tháng cho kế toán phòng khám.</p>
         </div>
       </div>
     </div>
@@ -1666,35 +1666,35 @@
 <section id="chi-phi" class="section section-alt">
   <div class="container">
     <div class="sec-head">
-      <span class="sec-num">Phần 06 · Chi phí vận hành</span>
-      <h2>Dự Toán Chi Phí Duy Trì Hệ Thống Hàng Tháng</h2>
-      <p>So sánh chi phí duy trì các dịch vụ bên thứ 3 hàng tháng giữa phương án truyền thống và phương án đề xuất để phòng khám chủ động ngân sách.</p>
+      <span class="sec-num">Phần 06 · Chi phí hàng tháng</span>
+      <h2>So Sánh Chi Phí Duy Trì Hàng Tháng</h2>
+      <p>So sánh khoản phí phải trả định kỳ hàng tháng giữa cách dùng Zalo doanh nghiệp thông thường và phương án đề xuất.</p>
     </div>
 
     <div class="data-table-wrap">
       <table class="data-table">
         <thead>
           <tr>
-            <th>Hạng mục duy trì</th>
-            <th>Phương án thông thường (Dùng Zalo OA / ZNS)</th>
-            <th>Phương án đề xuất (WordPress + GoClaw Zalo Cá nhân)</th>
+            <th>Khoản phí duy trì</th>
+            <th>Cách thông thường (Zalo Doanh nghiệp OA)</th>
+            <th>Phương án đề xuất (Zalo Cá nhân tự động)</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td><strong>Phí duy trì gói Zalo OA &amp; Cước tin nhắn nhắc hẹn</strong></td>
-            <td>~350.000đ – 450.000đ / tháng <em>(Gói OA API + ~300đ/tin ZNS)</em></td>
-            <td><strong style="color:var(--ok);">0đ / tháng</strong> <em>(Nhắn trực tiếp qua Zalo cá nhân)</em></td>
+            <td><strong>Phí gói Zalo &amp; Cước tin nhắn nhắc hẹn</strong></td>
+            <td>~350.000đ – 450.000đ / tháng <em>(Phí gói OA + ~300đ/tin)</em></td>
+            <td><strong style="color:var(--ok);">0đ / tháng</strong> <em>(Gửi trực tiếp từ Zalo cá nhân)</em></td>
           </tr>
           <tr>
-            <td><strong>Phí kết nối AI (Token LLM) khi bắn tin</strong></td>
+            <td><strong>Phí dịch vụ AI hỗ trợ gửi tin</strong></td>
             <td>Không áp dụng</td>
-            <td><strong style="color:var(--ok);">0đ / tháng</strong> <em>(Dùng cổng gửi tin trực tiếp, không qua AI)</em></td>
+            <td><strong style="color:var(--ok);">0đ / tháng</strong> <em>(Tự động gửi thẳng, không tốn phí AI)</em></td>
           </tr>
           <tr>
-            <td><strong>Xác nhận thanh toán chuyển khoản VietQR tự động</strong></td>
+            <td><strong>Tự động báo đã nhận chuyển khoản VietQR</strong></td>
             <td>0đ – 100.000đ / tháng</td>
-            <td><strong style="color:var(--ok);">0đ – 100.000đ / tháng</strong> <em>(Gói cơ bản SePay / Casso / PayOS)</em></td>
+            <td><strong style="color:var(--ok);">0đ – 100.000đ / tháng</strong> <em>(Gói cơ bản tự báo biến động số dư)</em></td>
           </tr>
           <tr class="total-row">
             <td>TỔNG CHI PHÍ DUY TRÌ DỰ KIẾN</td>
@@ -1709,7 +1709,7 @@
 
 <footer class="footer">
   <div class="container">
-    <strong>Bệnh viện thú y Pet24h Thạch Thất</strong> · Tài liệu Đề xuất Giải pháp Nâng cấp Website &amp; Tự động hóa Vận hành
+    <strong>Bệnh viện thú y Pet24h Thạch Thất</strong> · Đề xuất Nâng cấp Website Nhắc Hẹn &amp; Liên Kết Đối Tác
   </div>
 </footer>
 
